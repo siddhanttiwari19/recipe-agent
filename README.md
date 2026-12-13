@@ -44,6 +44,6 @@ Explore recipes by authentic culinary styles:
 
 ## 🚀 Getting Started
 
-The app is running locally at: 👉 [**http://localhost:8080**](http://localhost:8080)
+The app is running locally at: 👉 [**http://localhost:8080**](https://medvoice-assistant.streamlit.app/)
 
 Or open index.html directly in any web browser.
