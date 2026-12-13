@@ -42,8 +42,6 @@ Explore recipes by authentic culinary styles:
 
 ---
 
-## 🚀 Getting Started
 
-The app is running locally at: 👉 [**https://medvoice-assistant.streamlit.app/**](https://medvoice-assistant.streamlit.app/)
 
-Or open index.html directly in any web browser.
+ open index.html directly in any web browser.
